@@ -1,4 +1,4 @@
-## 前言
+## [前言](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/wiki#%E5%89%8D%E8%A8%80)
 ## 第一章 了解语言文件
 ### [1. 语言文件发展历史](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/wiki/%E5%86%85%E5%AE%B9#1-%E8%AF%AD%E8%A8%80%E6%96%87%E4%BB%B6%E5%8F%91%E5%B1%95%E5%8E%86%E5%8F%B2)
 - [① Minecraft 1.6.1 之前](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/wiki/%E5%86%85%E5%AE%B9#-minecraft-161-%E4%B9%8B%E5%89%8D)
