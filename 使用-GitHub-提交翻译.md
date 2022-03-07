@@ -1,3 +1,5 @@
+**提示**：本页所述内容面向完全没有 Git 及 GitHub 的翻译官，所以不遗巨细。
+
 # GitHub 是什么
 
 GitHub 是通过 Git 进行版本控制的软件源代码托管服务平台<sup>[1](https://zh.wikipedia.org/wiki/GitHub)</sup>。
