@@ -34,7 +34,7 @@ projects / {Minecraft 版本} / assets / {CurseForge 项目名称} / {ModID} / l
 3. 拉到网页底部，更改“**Commit changes**”中的选中至“**Create a new branch……**”
 4. 把 branch 名字改为模组名或者 modid（可选），选择“**Propose Changes**”。
 5. 弹出的页面是 pull request（拉取请求）的页面。
-6. 仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，二十四个字母）。
+6. 仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，第二十四个字母）。
 7. 选择“**Create pull request**”以创建 PR。
 
 # 利用在线编辑器（github.dev）提交
