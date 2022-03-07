@@ -24,8 +24,8 @@ projects / {Minecraft 版本} / assets / {CurseForge 项目名称} / {ModID} / l
 2. 选择导航栏中的“**Code**”。
 3. 选择文件树上方的“**Go to file**”。
 4. 键入 modid 查找。输入框在“**……Language-Package /**”的斜杠之后，如果丢失焦点请点击那里。
-5. 如果下方列表显示符合“**翻译文件位置**”路径的文件，点击它，查看下一个小节“**commit 并 pull request**”，否则继续第 6 步。
-6. 
+5. 如果下方列表显示符合“**翻译文件位置**”路径的文件，点击它，查看下一个小节“**propose changes（提议更改）**”，否则继续第 6 步。
+6. 按上一节“翻译文件位置”所述，创建文件夹及文件。
 
 ## propose changes（提议更改）
 
