@@ -43,10 +43,10 @@ Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`�
 6. **准备 PR**：弹出的页面即 Pull request（缩写：PR，拉取请求）。仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，第二十四个字母）。如果有其他事项交代，插入到那些提示之前。
 7. **提交 PR**：选择输入框右下的“**Create pull request**”以创建 PR。如果汉化没有完成，可创建 Draft PR。
 
-# 利用在线编辑器（利用在线编辑器（github.dev）提交）提交
+# 利用在线编辑器（github.dev）提交
 
 1. **Fork**：选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
-2. **打开在线VSC**：按下句号键或者把网址中的`.com`改为`.dev`，这时将打开在线版 VS Code（一款文本/代码编辑器）。
+2. **打开在线 VSC**：按下句号键或者把网址中的`.com`改为`.dev`，这时将打开在线版 VS Code（一款文本/代码编辑器）。
 3. **新建分支**：选择左下角“**GitHub**”右侧的分支按钮，在弹出窗口中选择“**Create new branch**”，并把它命名为将要提交翻译模组英文名或者 modid。
 4. **切换分支**：
 5. **做出更改**：
