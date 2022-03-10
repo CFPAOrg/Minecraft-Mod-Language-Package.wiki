@@ -12,30 +12,38 @@ GitHub 是通过 Git 进行版本控制的软件源代码托管服务平台<sup>
 
 ![image](https://user-images.githubusercontent.com/37480168/157077302-ac1bcf44-6b2f-48fa-8512-bdc9bde65fe1.png)
 
-# 翻译文件位置
+# 文件路径
 
-projects / {Minecraft 版本} / assets / {CurseForge 项目名称} / {ModID} / lang / zh_cn
+projects / {Minecraft 版本} / assets / {CurseForge 项目名称} / {ModID} / lang / zh_cn.json
+
+此例子演示的是 1.16 json 文件路径，而 1.12 lang 文件路径也十分类似。
+
+Tinkers Construct 的 CurseForge 页面地址为 <https://www.curseforge.com/minecraft/mc-mods/tinkers-construct>，则 `{CurseForge 项目名称}` 为 `mc-mods/` 到下一个 `/` 之间的内容，即 `tinkers-construct`。
+
+Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`，则 `{ModId}` 为 `assets/` 和 `/lang` 之间的内容，即 `tconstruct`。
+
+最终你要提交翻译文件的路径为 `projects/1.16/assets/tinkers-construct/tconstruct/lang/zh_cn.json`。
 
 # 利用 GitHub 网页提交
 
-## 查找或创建文件（夹）
+## 查找或创建文件
 
 1. 选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
-2. 选择导航栏中的“**Code**”。
-3. 选择文件树上方的“**Go to file**”（转到文件）。
-4. 键入 modid 查找。输入框在“**……Language-Package /**”的斜杠之后，如果丢失焦点请点击那里。
-5. 如果下方列表显示符合“**翻译文件位置**”路径的文件，点击它，查看下一个小节“**propose changes（提议更改）**”，否则继续第 6 步。
-6. 按上一节“翻译文件位置”所述，创建文件夹及文件。
+2. 确保你在“**Code**”页中。选择文件树上方的“**Go to file**”（转到文件）。
+3. 输入 modid 查找。输入框在“**……Language-Package /**”的斜杠之后，如果丢失焦点请点击那里。
+4. 如果下方列表显示符合“**文件路径**”的文件，选择它，跳到下一个小节“**commit change（提交更改）**”，否则继续第 5 步。
+5. 选择导航栏中的“**Code**”返回主页，打开`projects/{Minecraft 版本}/assets`文件夹。
+6. 选择右上角的“**Add file**”>“**Create new file**”，在“**Name your file**”输入框中输入`{CurseForge 项目名称}/{ModID}/lang/zh_cn.json`（具体规则见“**文件路径**”一节）。
 
-## propose changes（提议更改）
+## commit change（提交更改）
 
-1. 选择文件右上角的“笔”形图标进入编辑模式。
-2. 把本地编辑器中的汉化文本全数通过复制粘贴转移过来。
-3. 拉到网页底部，更改“**Commit changes**”中的选中至“**Create a new branch……**”
-4. 把 branch 名字改为模组名或者 modid，选择“**Propose Changes**”。
-5. 弹出的页面是 pull request（拉取请求）的页面。
-6. 仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，第二十四个字母）。
-7. 如果有其他事项交代，插入到提交模板之前。
+1. 选择文件右上角的“笔”形图标进入编辑，若是新建的文件则已经处于编辑中了。
+2. 做出你想要的更改。例如把本地的整个汉化文件粘贴过来。
+3. 拉到网页底部，选择绿色的“**Commit changes**”或“**Commit new file**”。
+4. 再次利用“**Go to file**”找到 en_us.json 或者 “**Add file**”一个 en_us.json，commit 它。
+5. 选择导航栏中的“**Code**”，你会看到一个黄色的“XXX had recent pushes XXX ago”提示，点击它右侧的“**Compare & pull request**”。
+6. 弹出的页面即 Pull request（缩写：PR，拉取请求）。仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，第二十四个字母）。
+7. 如果有其他事项交代，插入到那些提示之前。
 8. 选择“**Create pull request**”以创建 PR。
 
 # 利用在线编辑器（github.dev）提交
