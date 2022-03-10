@@ -22,7 +22,7 @@ projects / {Minecraft 版本} / assets / {CurseForge 项目名称} / {ModID} / l
 
 1. 选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
 2. 选择导航栏中的“**Code**”。
-3. 选择文件树上方的“**Go to file**”。
+3. 选择文件树上方的“**Go to file**”（转到文件）。
 4. 键入 modid 查找。输入框在“**……Language-Package /**”的斜杠之后，如果丢失焦点请点击那里。
 5. 如果下方列表显示符合“**翻译文件位置**”路径的文件，点击它，查看下一个小节“**propose changes（提议更改）**”，否则继续第 6 步。
 6. 按上一节“翻译文件位置”所述，创建文件夹及文件。
@@ -32,10 +32,11 @@ projects / {Minecraft 版本} / assets / {CurseForge 项目名称} / {ModID} / l
 1. 选择文件右上角的“笔”形图标进入编辑模式。
 2. 把本地编辑器中的汉化文本全数通过复制粘贴转移过来。
 3. 拉到网页底部，更改“**Commit changes**”中的选中至“**Create a new branch……**”
-4. 把 branch 名字改为模组名或者 modid（可选），选择“**Propose Changes**”。
+4. 把 branch 名字改为模组名或者 modid，选择“**Propose Changes**”。
 5. 弹出的页面是 pull request（拉取请求）的页面。
 6. 仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，第二十四个字母）。
-7. 选择“**Create pull request**”以创建 PR。
+7. 如果有其他事项交代，插入到提交模板之前。
+8. 选择“**Create pull request**”以创建 PR。
 
 # 利用在线编辑器（github.dev）提交
 
