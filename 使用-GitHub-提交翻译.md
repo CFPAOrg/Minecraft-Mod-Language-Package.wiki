@@ -28,25 +28,30 @@ Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`�
 
 ## 查找或创建文件
 
-1. 选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
-2. 确保你在“**Code**”页中。选择文件树上方的“**Go to file**”（转到文件）。
-3. 输入 modid 查找。输入框在“**……Language-Package /**”的斜杠之后，如果丢失焦点请点击那里。
-4. 如果下方列表显示符合“**文件路径**”的文件，选择它，跳到下一个小节“**commit change（提交更改）**”，否则继续第 5 步。
-5. 选择导航栏中的“**Code**”返回主页，打开`projects/{Minecraft 版本}/assets`文件夹。
-6. 选择右上角的“**Add file**”>“**Create new file**”，在“**Name your file**”输入框中输入`{CurseForge 项目名称}/{ModID}/lang/zh_cn.json`（具体规则见“**文件路径**”一节）。
+1. **Fork**：选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
+2. **搜索**：确保你在“**Code**”页中。选择文件树上方的“**Go to file**”（转到文件）。输入 modid 查找。输入框在“**……Language-Package /**”的斜杠之后，如果丢失焦点请点击那里。
+3. **找到文件**：如果下方列表显示符合“**文件路径**”的文件，选择它，跳到下一个小节“**commit change（提交更改）**”，否则继续第 4 步。
+4. **新建文件**：选择导航栏中的“**Code**”返回主页，打开`projects/{Minecraft 版本}/assets`文件夹。选择右上角的“**Add file**”>“**Create new file**”，在“**Name your file**”输入框中输入`{CurseForge 项目名称}/{ModID}/lang/zh_cn.json`（具体规则见“**文件路径**”一节）。
 
 ## commit change（提交更改）
 
-1. 选择文件右上角的“笔”形图标进入编辑，若是新建的文件则已经处于编辑中了。
-2. 做出你想要的更改。例如把本地的整个汉化文件粘贴过来。
-3. 拉到网页底部，选择绿色的“**Commit changes**”或“**Commit new file**”。
-4. 再次利用“**Go to file**”找到 en_us.json 或者 “**Add file**”一个 en_us.json，commit 它。
-5. 选择导航栏中的“**Code**”，你会看到一个黄色的“XXX had recent pushes XXX ago”提示，点击它右侧的“**Compare & pull request**”。
-6. 弹出的页面即 Pull request（缩写：PR，拉取请求）。仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，第二十四个字母）。
-7. 如果有其他事项交代，插入到那些提示之前。
-8. 选择“**Create pull request**”以创建 PR。
+1. **进入编辑**：选择文件右上角的“笔”形图标进入编辑，若是新建的文件则已经处于编辑中了。
+2. **做出更改**：做出你想要的更改。例如把本地的整个汉化文件粘贴过来。
+3. **Commit 中文**：拉到网页底部，选择绿色的“**Commit changes**”或“**Commit new file**”。
+4. **Commit 英文**：再次利用“**Go to file**”找到 en_us.json 或者 “**Add file**”一个 en_us.json，commit 它。
+5. **查看提示**：选择导航栏中的“**Code**”，你会看到一个黄色的“XXX had recent pushes XXX ago”提示，点击它右侧的“**Compare & pull request**”。
+6. **准备 PR**：弹出的页面即 Pull request（缩写：PR，拉取请求）。仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，第二十四个字母）。如果有其他事项交代，插入到那些提示之前。
+7. **提交 PR**：选择输入框右下的“**Create pull request**”以创建 PR。如果汉化没有完成，可创建 Draft PR。
 
-# 利用在线编辑器（github.dev）提交
+# 利用在线编辑器（利用在线编辑器（github.dev）提交）提交
+
+1. **Fork**：选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
+2. **打开在线VSC**：按下句号键或者把网址中的`.com`改为`.dev`，这时将打开在线版 VS Code（一款文本/代码编辑器）。
+3. **新建分支**：选择左下角“**GitHub**”右侧的分支按钮，在弹出窗口中选择“**Create new branch**”，并把它命名为将要提交翻译模组英文名或者 modid。
+4. **切换分支**：
+5. **做出更改**：
+6. **Commit**：
+
 
 # 利用 GitHub Desktop 提交
 
