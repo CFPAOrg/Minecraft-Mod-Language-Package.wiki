@@ -47,7 +47,7 @@ Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`�
 
 1. **Fork**：选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
 2. **打开在线 VSC**：按下句号键或者把网址中的`.com`改为`.dev`，这时将打开在线版 VS Code（一款文本/代码编辑器）。
-3. **新建分支**：选择左下角“**GitHub**”右侧的分支按钮，在弹出窗口中选择“**Create new branch**”，并把它命名为将要提交翻译模组英文名或者 modid。
+3. **新建分支**：选择左侧的“**Source Control**”按钮，在弹出窗口中选择“**Create new branch**”，并把它命名为将要提交翻译模组英文名或者 modid。
 4. **切换分支**：
 5. **做出更改**：
 6. **Commit**：
