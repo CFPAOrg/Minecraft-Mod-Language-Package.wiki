@@ -1,4 +1,4 @@
-**提示**：本页所述内容面向完全没有 Git 及 GitHub 的翻译官，所以不遗巨细。
+**提示**：本页所述内容面向完全没有 Git 及 GitHub 基础的翻译官。
 
 # GitHub 是什么
 
@@ -45,12 +45,20 @@ Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`�
 
 # 利用在线编辑器（github.dev）提交
 
+其本质是一个在线 Visual Studio Code（一款文本编辑软件）。
+
 1. **Fork**：选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
 2. **打开在线 VSC**：按下句号键或者把网址中的`.com`改为`.dev`，这时将打开在线版 VS Code（一款文本/代码编辑器）。
-3. **新建分支**：选择左侧的“**Source Control**”按钮，在弹出窗口中选择“**Create new branch**”，并把它命名为将要提交翻译模组英文名或者 modid。
-4. **切换分支**：
-5. **做出更改**：
-6. **Commit**：
+3. **新建分支**：选择左侧的“**Source Control**”按钮（上数第三个）。在“**SOURCE CONTROL REPOSITORIES**”下点击“![150px-Octicons-git-branch0 07 svg](https://user-images.githubusercontent.com/37480168/159112330-7162436f-1bc5-47bc-b3e1-24f405672521.png)main”，在弹出窗口中选择“**Create New Branch**”，输入要提交翻译模组英文名或者 modid。按下 Enter 键。
+> * 如果 SOURCE CONTROL REPOSITORIES 不可见：点击 SOURCE CONTROL 面板最顶上右侧的“三个点”菜单然后勾选即可。
+> * 分支名不能含有空格，可以使用驼峰命名法或使用“-”代替空格。
+4. **切换分支**：在弹出的窗口中选择“**Switch to Branch**”。
+5. **搜索文件**：按下 Ctrl + P 呼出搜索，输入 CurseForge 项目名称或 MODID 查找。
+6. **新建文件（夹）**：如果没有搜到就选择左侧的“**Explorer**”（上数第一个）按钮，依照上文“**文件路径**”创建路径和文件。右击 assets 文件夹，选择“**New Folder**”，输入`CurseForge 项目名称/MODID/lang`来一次性创建三个文件夹。也可以依次单独新建。最后在 lang 文件夹下新建`zh_cn.json`以及`en_us.json`文件，如果作者母语非英语且提供了其母语的语言文件，请一并新建。
+7. **commit**：对语言文件做出你想做的更改后，转到“**Source Control**”面板（左侧上数第三个按钮），在“**SOURCE CONTROL**”下的 message 处填入修改说明，再点击“**SOURCE CONTROL**”右侧的“√” commit（提交）你的更改。
+8. **Pull request**（缩写：PR，拉取请求）：回到
+
+
 
 
 # 利用 GitHub Desktop 提交
