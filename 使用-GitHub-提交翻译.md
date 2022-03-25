@@ -56,7 +56,9 @@ Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`�
 5. **搜索文件**：按下 Ctrl + P 呼出搜索，输入 CurseForge 项目名称或 MODID 查找。
 6. **新建文件（夹）**：如果没有搜到就选择左侧的“**Explorer**”（上数第一个）按钮，依照上文“**文件路径**”创建路径和文件。右击 assets 文件夹，选择“**New Folder**”，输入`CurseForge 项目名称/MODID/lang`来一次性创建三个文件夹。也可以依次单独新建。最后在 lang 文件夹下新建`zh_cn.json`以及`en_us.json`文件，如果作者母语非英语且提供了其母语的语言文件，请一并新建。
 7. **commit**：对语言文件做出你想做的更改后，转到“**Source Control**”面板（左侧上数第三个按钮），在“**SOURCE CONTROL**”下的 message 处填入修改说明，再点击“**SOURCE CONTROL**”右侧的“√” commit（提交）你的更改。
-8. **Pull request**（缩写：PR，拉取请求）：回到
+8. **查看提示**（缩写：PR，拉取请求）： 返回[仓库](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package)的 Code 页，你会看到一个黄色的“XXX had recent pushes XXX ago”提示，选择它右侧的“**Compare & pull request**”。
+9. **准备 PR**：弹出的页面即 Pull request（缩写：PR，拉取请求）。仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，第二十四个字母）。如果有其他事项交代，插入到那些提示之前。
+10. **提交 PR**：选择输入框右下的“**Create pull request**”以创建 PR。如果汉化没有完成，可创建 Draft PR。
 
 
 
