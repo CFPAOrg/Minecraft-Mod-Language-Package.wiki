@@ -27,6 +27,8 @@ Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`�
 
 # 利用在线编辑器（github.dev）提交
 
+**[视频教程](https://www.bilibili.com/video/BV1Xi4y1r7S2?share_source=copy_web)**
+
 其本质是一个在线 Visual Studio Code（一款文本编辑软件）。
 
 1. **Fork**：选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
