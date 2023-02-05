@@ -1,4 +1,4 @@
-**提示**：本页所述内容面向完全没有 Git 及 GitHub 基础的翻译官。
+**提示**：本页所述内容面向完全没有 Git 及 GitHub 基础的译员。
 
 # GitHub 是什么
 
@@ -14,13 +14,13 @@ GitHub 是通过 Git 进行版本控制的软件源代码托管服务平台<sup>
 
 # 文件路径
 
-projects / {Minecraft 版本} / assets / {CurseForge 项目名称} / {ModID} / lang / zh_cn.json
+projects / {Minecraft 版本} / assets / {CurseForge 项目名称} / {命名空间} / lang / zh_cn.json
 
 此例子演示的是 1.16 json 文件路径，而 1.12 lang 文件路径也十分类似。
 
 Tinkers Construct 的 CurseForge 页面地址为 <https://www.curseforge.com/minecraft/mc-mods/tinkers-construct>，则 `{CurseForge 项目名称}` 为 `mc-mods/` 到下一个 `/` 之间的内容，即 `tinkers-construct`。
 
-Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`，则 `{ModId}` 为 `assets/` 和 `/lang` 之间的内容，即 `tconstruct`。
+Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`，则 `{命名空间}` 为 `assets/` 和 `/lang` 之间的内容，即 `tconstruct`。
 
 最终你要提交翻译文件的路径为 `projects/1.16/assets/tinkers-construct/tconstruct/lang/zh_cn.json`。
 
@@ -33,11 +33,11 @@ Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`�
 
 1. **Fork**：选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
 2. **打开在线 VSC**：按下句号键或者把网址中的`.com`改为`.dev`，这时将打开在线版 VS Code（一款文本/代码编辑器）。
-3. **新建分支**：左下角有一绿色背景的“**GitHub**”字样，选择其右侧的“![150px-Octicons-git-branch0 07 svg](https://user-images.githubusercontent.com/37480168/159112330-7162436f-1bc5-47bc-b3e1-24f405672521.png)main”，在弹出窗口中选择“**Create New Branch**”，输入要提交翻译模组英文名或者 modid。按下 Enter 键。
+3. **新建分支**：左下角有一绿色背景的“**GitHub**”字样，选择其右侧的“![150px-Octicons-git-branch0 07 svg](https://user-images.githubusercontent.com/37480168/159112330-7162436f-1bc5-47bc-b3e1-24f405672521.png)main”，在弹出窗口中选择“**Create New Branch**”，输入要提交翻译模组英文名或者命名空间。按下 Enter 键。
 > * 分支名不能含有空格，可以使用驼峰命名法或使用“-”代替空格。
 4. **切换分支**：在弹出的窗口中选择“**Switch to Branch**”。
-5. **搜索文件**：按下 Ctrl + P 呼出搜索，输入 CurseForge 项目名称或 MODID 查找。
-6. **新建文件（夹）**：如果没有搜到就选择左侧的“**Explorer**”（上数第一个）按钮，依照上文“**文件路径**”创建路径和文件。右击 assets 文件夹，选择“**New Folder**”，输入`CurseForge 项目名称/MODID/lang`来一次性创建三个文件夹。也可以依次单独新建。最后在 lang 文件夹下新建`zh_cn.json`以及`en_us.json`文件，如果作者母语非英语且提供了其母语的语言文件，请一并新建。
+5. **搜索文件**：按下 Ctrl + P 呼出搜索，输入 CurseForge 项目名称或命名空间找。
+6. **新建文件（夹）**：如果没有搜到就选择左侧的“**Explorer**”（上数第一个）按钮，依照上文“**文件路径**”创建路径和文件。右击 assets 文件夹，选择“**New Folder**”，输入`CurseForge 项目名称/命名空间/lang`来一次性创建三个文件夹。也可以依次单独新建。最后在 lang 文件夹下新建`zh_cn.json`以及`en_us.json`文件，如果作者母语非英语且提供了其母语的语言文件，请一并新建。
 7. **commit**：对语言文件做出你想做的更改后，转到“**Source Control**”面板（左侧上数第三个按钮），在“**SOURCE CONTROL**”下的 message 处填入修改说明，再点击“**SOURCE CONTROL**”右侧的“√” commit（提交）你的更改。
 8. **查看提示**： 返回[仓库](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package)的 Code 页，你会看到一个黄色的“XXX had recent pushes XXX ago”提示，选择它右侧的“**Compare & pull request**”。
 9. **准备 PR**：弹出的页面即 Pull request（缩写：PR，拉取请求）。仔细阅读提交模板中的事项并照做，把`- [ ]`改成`- [x]`（x，第二十四个字母）。如果有其他事项交代，插入到那些提示之前。
@@ -49,9 +49,9 @@ Tinkers Construct 英文原文的路径为 `assets/tconstruct/lang/en_us.json`�
 ## 查找或创建文件
 
 1. **Fork**：选择页面最上方仓库名右侧按钮中的“**Fork**”。这时网页应跳转到名为 {你的用户名} / Minecraft-Mod-Language-Package 的仓库。
-2. **搜索**：确保你在“**Code**”页中。选择文件树上方的“**Go to file**”（转到文件）。输入 modid 查找。输入框在“**……Language-Package /**”的斜杠之后，如果丢失焦点请选择那里。
+2. **搜索**：确保你在“**Code**”页中。选择文件树上方的“**Go to file**”（转到文件）。输入命名空间查找。输入框在“**……Language-Package /**”的斜杠之后，如果丢失焦点请选择那里。
 3. **找到文件**：如果下方列表显示符合“**文件路径**”的文件，选择它，跳到下一个小节“**commit change（提交更改）**”，否则继续第 4 步。
-4. **新建文件**：选择导航栏中的“**Code**”返回主页，打开`projects/{Minecraft 版本}/assets`文件夹。选择右上角的“**Add file**”>“**Create new file**”，在“**Name your file**”输入框中输入`{CurseForge 项目名称}/{ModID}/lang/zh_cn.json`（具体规则见“**文件路径**”一节）。
+4. **新建文件**：选择导航栏中的“**Code**”返回主页，打开`projects/{Minecraft 版本}/assets`文件夹。选择右上角的“**Add file**”>“**Create new file**”，在“**Name your file**”输入框中输入`{CurseForge 项目名称}/{命名空间}/lang/zh_cn.json`（具体规则见“**文件路径**”一节）。
 
 ## commit change（提交更改）
 
